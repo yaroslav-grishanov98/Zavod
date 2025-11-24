@@ -7,6 +7,7 @@ class IsActiveUser(permissions.BasePermission):
     def has_permission(self, request, view):
         return request.user and request.user.is_active
 
+
 class NetworkNodeViewSet(viewsets.ModelViewSet):
     queryset = NetworkNode.objects.all()
     serializer_class = NetworkNodeSerializer
