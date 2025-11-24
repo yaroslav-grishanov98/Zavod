@@ -21,5 +21,5 @@
 
 1. Клонируйте репозиторий:
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/yaroslav-grishanov98/Zavod
 cd python_zzz
